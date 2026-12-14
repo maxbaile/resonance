@@ -41,9 +41,11 @@ export async function SiteFooter() {
         </nav>
       </div>
 
-      <div className="w-full border-t border-taupe">
+      <div className="w-full shadow-[inset_0_1px_0_var(--color-taupe)]">
         <div className="mx-auto flex max-w-[1280px] flex-col items-center justify-between gap-4 px-6 py-4 md:flex-row md:px-20">
-          <Logo className="hidden md:inline-flex" />
+          <div className="hidden md:block">
+            <Logo />
+          </div>
           <div className="flex flex-col items-center gap-4 md:flex-row">
             <p className="text-base leading-[50px] text-ink">
               © {year} {siteConfig.name}. All rights reserved.

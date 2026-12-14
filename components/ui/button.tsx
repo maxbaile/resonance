@@ -5,7 +5,7 @@ import { cn } from "@/lib/cn";
 type Variant = "primary" | "secondary";
 
 const base =
-  "inline-flex items-center justify-center whitespace-nowrap rounded-pill border px-8 py-2.5 text-base leading-normal transition-[background-color,border-color,box-shadow,transform] duration-300 ease-out-soft active:scale-[0.97]";
+  "inline-flex items-center justify-center whitespace-nowrap rounded-pill border px-8 leading-normal transition-[background-color,border-color,box-shadow,transform] duration-300 ease-out-soft active:scale-[0.97]";
 
 const variants: Record<Variant, string> = {
   primary:
@@ -14,8 +14,16 @@ const variants: Record<Variant, string> = {
     "border-taupe bg-canvas text-black hover:border-ink hover:bg-white hover:shadow-[0_8px_24px_-14px_rgb(82_72_62/0.6)]",
 };
 
-type ButtonLinkProps = ComponentProps<typeof Link> & { variant?: Variant };
+type Size = "md" | "lg";
 
-export function ButtonLink({ variant = "primary", className, ...props }: ButtonLinkProps) {
-  return <Link className={cn(base, variants[variant], className)} {...props} />;
+const sizes: Record<Size, string> = {
+  // 44px tall, border included — matches the Figma buttons.
+  md: "py-[9px] text-base",
+  lg: "py-3 text-lg",
+};
+
+type ButtonLinkProps = ComponentProps<typeof Link> & { variant?: Variant; size?: Size };
+
+export function ButtonLink({ variant = "primary", size = "md", className, ...props }: ButtonLinkProps) {
+  return <Link className={cn(base, sizes[size], variants[variant], className)} {...props} />;
 }
