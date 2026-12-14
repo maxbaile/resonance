@@ -42,6 +42,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={poppins.variable}>
       <body className="relative flex min-h-dvh flex-col">
+        <noscript>
+          <style>{".reveal{opacity:1;transform:none}"}</style>
+        </noscript>
         <a
           href="#content"
           className="sr-only z-50 rounded-pill bg-ink px-4 py-2 text-white focus:not-sr-only focus:absolute focus:top-4 focus:left-4"
