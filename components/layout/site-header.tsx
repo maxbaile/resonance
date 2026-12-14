@@ -96,7 +96,8 @@ export function SiteHeader() {
             <li className="pt-2">
               <ButtonLink
                 href={siteConfig.cta.href}
-                className="w-full py-3 text-lg"
+                size="lg"
+                className="w-full"
                 onClick={() => setOpen(false)}
               >
                 {siteConfig.cta.label}

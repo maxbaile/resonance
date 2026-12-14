@@ -18,8 +18,12 @@
   --color-swatch-green: #94915b;
   --color-swatch-red: #883d39;
 
-  /* Typography */
+  /* Typography — Figma uses Poppins' "normal" line height (1.5) */
   --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --text-base--line-height: 1.5;
+  --text-lg--line-height: 1.5;
+  --text-xl--line-height: 1.5;
+  --text-2xl--line-height: 1.5;
 
   /* Radii */
   --radius-card: 24px;

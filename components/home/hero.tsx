@@ -22,7 +22,7 @@ export function Hero() {
             src={heroHeadphones}
             alt="Resonance Aura Pro II headphones in sand"
             fill
-            preload
+            loading="eager"
             fetchPriority="high"
             sizes="(min-width: 1280px) 1084px, (min-width: 768px) 85vw, 420px"
             className="pointer-events-none translate-y-[2.66%] scale-[1.2426] object-contain md:translate-y-0 md:scale-100"
