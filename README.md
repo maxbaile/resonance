@@ -72,5 +72,5 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Credits
 
-- Design: ["Headphones Website"](https://www.figma.com/community/file/1509422144455807630/headphones-website), Figma Community
+- Design: ["Headphones Website"](https://www.figma.com/community/file/1509422144455807630/headphones-website) by Anima and Ognjen Krackovic (Figma Community)
 - Development: Max Baile
