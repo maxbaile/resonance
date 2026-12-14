@@ -27,6 +27,7 @@ export function DetailGallery() {
       <Reveal>
         <SectionHeading
           id="details-title"
+          mobileLeading="normal"
           title="Every Detail Matters"
           description="From the stitch to the signal, precision lives here."
         />
